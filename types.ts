@@ -11,6 +11,17 @@ export interface TravelPackage {
   inclusions: string[];
 }
 
+export interface Destination {
+  id: string;
+  name: string;
+  country: string;
+  image: string;
+  category: 'Beach' | 'City' | 'Mountain' | 'Cultural' | 'Nature';
+  description: string;
+  price: number;
+  rating: number;
+}
+
 export interface Testimonial {
   id: string;
   name: string;

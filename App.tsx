@@ -3,6 +3,7 @@ import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { PackageCard } from './components/PackageCard';
 import { BookingSection } from './components/BookingSection';
+import { DestinationsSection } from './components/DestinationsSection';
 import { Footer } from './components/Footer';
 import { POPULAR_PACKAGES, TESTIMONIALS } from './constants';
 import { ArrowRight, Star, Plane, Shield, Headphones } from 'lucide-react';
@@ -63,64 +64,8 @@ const App: React.FC = () => {
         </div>
       </section>
 
-      {/* Destinations (Gallery Grid) */}
-      <section id="destinations" className="py-20 bg-white">
-        <div className="container mx-auto px-4">
-           <div className="text-center mb-16">
-              <span className="text-teal-600 font-bold uppercase tracking-wider text-sm">Explore</span>
-              <h2 className="text-3xl md:text-4xl font-bold mt-2">Trending Destinations</h2>
-           </div>
-
-           <div className="grid grid-cols-1 md:grid-cols-4 gap-4 h-[600px] md:h-[500px]">
-             {/* Large Item */}
-             <div className="md:col-span-2 md:row-span-2 relative group overflow-hidden rounded-2xl cursor-pointer">
-               <img src="https://picsum.photos/seed/maldives/800/800" alt="Maldives" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
-               <div className="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
-               <div className="absolute bottom-6 left-6 text-white">
-                 <h3 className="text-2xl font-bold">Maldives</h3>
-                 <p className="opacity-90">Tropical Paradise</p>
-               </div>
-             </div>
-             
-             {/* Small Items */}
-             <div className="relative group overflow-hidden rounded-2xl cursor-pointer">
-               <img src="https://picsum.photos/seed/greece/400/400" alt="Greece" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
-               <div className="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
-               <div className="absolute bottom-4 left-4 text-white">
-                 <h3 className="text-lg font-bold">Greece</h3>
-                 <p className="text-sm opacity-90">Ancient History</p>
-               </div>
-             </div>
-             
-             <div className="relative group overflow-hidden rounded-2xl cursor-pointer">
-               <img src="https://picsum.photos/seed/italy/400/400" alt="Italy" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
-               <div className="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
-               <div className="absolute bottom-4 left-4 text-white">
-                 <h3 className="text-lg font-bold">Italy</h3>
-                 <p className="text-sm opacity-90">Culinary Delight</p>
-               </div>
-             </div>
-
-             <div className="relative group overflow-hidden rounded-2xl cursor-pointer">
-               <img src="https://picsum.photos/seed/thailand/400/400" alt="Thailand" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
-               <div className="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
-               <div className="absolute bottom-4 left-4 text-white">
-                 <h3 className="text-lg font-bold">Thailand</h3>
-                 <p className="text-sm opacity-90">Exotic Culture</p>
-               </div>
-             </div>
-
-             <div className="relative group overflow-hidden rounded-2xl cursor-pointer">
-               <img src="https://picsum.photos/seed/dubai/400/400" alt="Dubai" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
-               <div className="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
-               <div className="absolute bottom-4 left-4 text-white">
-                 <h3 className="text-lg font-bold">Dubai</h3>
-                 <p className="text-sm opacity-90">Modern Luxury</p>
-               </div>
-             </div>
-           </div>
-        </div>
-      </section>
+      {/* Destinations Section */}
+      <DestinationsSection />
 
       {/* Booking Section */}
       <BookingSection />

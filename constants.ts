@@ -1,4 +1,4 @@
-import { TravelPackage, Testimonial } from './types';
+import { TravelPackage, Testimonial, Destination } from './types';
 
 export const POPULAR_PACKAGES: TravelPackage[] = [
   {
@@ -49,6 +49,17 @@ export const POPULAR_PACKAGES: TravelPackage[] = [
     reviews: 210,
     inclusions: ['Flight', 'Hotel', 'Bullet Train', 'Food Tour'],
   },
+];
+
+export const DESTINATIONS: Destination[] = [
+  { id: '1', name: 'Maldives', country: 'Maldives', image: 'https://picsum.photos/seed/maldives/800/800', category: 'Beach', description: 'Crystal clear waters and overwater bungalows.', price: 1200, rating: 4.9 },
+  { id: '2', name: 'Santorini', country: 'Greece', image: 'https://picsum.photos/seed/greece/800/800', category: 'Cultural', description: 'White-washed buildings and stunning sunsets.', price: 950, rating: 4.8 },
+  { id: '3', name: 'Kyoto', country: 'Japan', image: 'https://picsum.photos/seed/kyoto/800/800', category: 'Cultural', description: 'Ancient temples and beautiful cherry blossoms.', price: 1100, rating: 4.9 },
+  { id: '4', name: 'Zermatt', country: 'Switzerland', image: 'https://picsum.photos/seed/swissalps/800/800', category: 'Mountain', description: 'Skiing, hiking, and breathtaking peaks.', price: 1500, rating: 4.7 },
+  { id: '5', name: 'Dubai', country: 'UAE', image: 'https://picsum.photos/seed/dubai/800/800', category: 'City', description: 'Futuristic architecture and luxury shopping.', price: 800, rating: 4.6 },
+  { id: '6', name: 'Bali', country: 'Indonesia', image: 'https://picsum.photos/seed/bali2/800/800', category: 'Beach', description: 'Tropical paradise with rich culture.', price: 700, rating: 4.8 },
+  { id: '7', name: 'New York', country: 'USA', image: 'https://picsum.photos/seed/nyc/800/800', category: 'City', description: 'The city that never sleeps.', price: 1300, rating: 4.5 },
+  { id: '8', name: 'Machu Picchu', country: 'Peru', image: 'https://picsum.photos/seed/peru/800/800', category: 'Mountain', description: 'Ancient Incan citadel set high in the Andes.', price: 1400, rating: 4.9 },
 ];
 
 export const TESTIMONIALS: Testimonial[] = [
